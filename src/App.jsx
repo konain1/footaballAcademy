@@ -6,6 +6,8 @@ import PitchEducation from './components/PitchEducation';
 import TacticalConcepts from './components/TacticalConcepts';
 import './App.css';
 import PlayerRoles from './components/PlayerRoles';
+import Contact from './components/Contact';
+import About from './components/About';
 
 function App() {
   const [selectedFormation, setSelectedFormation] = useState(null);
@@ -146,6 +148,16 @@ function App() {
             <PlayerRoles />
           )
         }
+        {
+          currentView ==='contact' && (
+            <Contact />
+          )
+        }
+        {
+          currentView === 'about' && (
+            <About/>
+          )
+        }
       </main>
 
       {/* Footer */}
@@ -162,8 +174,8 @@ function App() {
             <a href="#" className="footer-link" onClick={() => handleNavigation('home')}>Home</a>
             <a href="#" className="footer-link" onClick={() => handleNavigation('formations')}>Formations</a>
             <a href="#" className="footer-link" onClick={() => handleNavigation('education')}>Education</a>
-            <a href="#" className="footer-link">About Us</a>
-            <a href="#" className="footer-link">Contact</a>
+            <a href="#" className="footer-link" onClick={()=>handleNavigation('about')}>About Us</a>
+            <a href="#" className="footer-link" onClick={()=>handleNavigation('contact')}>Contact</a>
           </div>
           <div className="footer-copyright">
             © 2025 KO9 Football Academy. All rights reserved.
