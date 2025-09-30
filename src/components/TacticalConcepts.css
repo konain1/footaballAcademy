@@ -1,0 +1,42 @@
+.tactical-concepts {
+  padding: 2rem 1rem;
+  background: #f5f8fa;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+}
+.tc-title {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #222;
+  font-weight: bold;
+}
+.tc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+.tc-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(20,40,100,0.06);
+  padding: 1.5rem;
+  text-align: center;
+  transition: box-shadow 0.2s;
+}
+.tc-card:hover {
+  box-shadow: 0 4px 16px rgba(20,40,100,0.14);
+}
+.tc-icon {
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+}
+.tc-card-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #114488;
+  margin-bottom: 0.4rem;
+}
+.tc-card-desc {
+  font-size: 1rem;
+  color: #445566;
+}

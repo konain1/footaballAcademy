@@ -1,0 +1,509 @@
+/* ========================================
+   FORMATION DISPLAY COMPONENT
+   ======================================== */
+
+.formation-display {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  background: #f5f5f5;
+}
+
+/* Back Button (Standalone) */
+.back-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.back-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(102, 126, 234, 0.4);
+}
+
+.back-button:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.back-button-icon {
+  font-size: 1.2rem;
+  transition: transform 0.3s ease;
+}
+
+.back-button:hover .back-button-icon {
+  transform: translateX(-4px);
+}
+
+/* Formation Header */
+.formation-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 30px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.formation-title {
+  font-size: 2.5rem;
+  margin: 0 0 10px 0;
+  font-weight: 700;
+}
+
+.formation-description {
+  font-size: 1.1rem;
+  margin: 10px 0;
+  opacity: 0.95;
+}
+
+.formation-difficulty {
+  margin-top: 15px;
+}
+
+.difficulty-badge {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.difficulty-beginner {
+  background: #10b981;
+  color: white;
+}
+
+.difficulty-intermediate {
+  background: #f59e0b;
+  color: white;
+}
+
+.difficulty-advanced {
+  background: #ef4444;
+  color: white;
+}
+
+/* Football Pitch */
+.football-pitch {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  height: 800px;
+  margin: 0 auto 40px;
+  background: linear-gradient(180deg, #2d5a2d 0%, #1e401e 100%);
+  border: 4px solid #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+}
+
+/* Pitch Lines */
+.pitch-lines {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+/* Center Line */
+.center-line {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: #ffffff;
+  transform: translateY(-50%);
+}
+
+/* Center Circle */
+.center-circle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 180px;
+  height: 180px;
+  border: 3px solid #ffffff;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* Center Spot */
+.center-spot {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 12px;
+  height: 12px;
+  background: #ffffff;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* Penalty Areas (18-yard boxes) */
+.penalty-area {
+  position: absolute;
+  left: 50%;
+  width: 60%;
+  height: 20%;
+  border: 3px solid #ffffff;
+  transform: translateX(-50%);
+}
+
+.penalty-area-top {
+  top: 0;
+  border-top: none;
+}
+
+.penalty-area-bottom {
+  bottom: 0;
+  border-bottom: none;
+}
+
+/* Goal Areas (6-yard boxes) */
+.goal-area {
+  position: absolute;
+  left: 50%;
+  width: 35%;
+  height: 10%;
+  border: 3px solid #ffffff;
+  transform: translateX(-50%);
+}
+
+.goal-area-top {
+  top: 0;
+  border-top: none;
+}
+
+.goal-area-bottom {
+  bottom: 0;
+  border-bottom: none;
+}
+
+/* Goals */
+.goal {
+  position: absolute;
+  left: 50%;
+  width: 25%;
+  height: 3%;
+  background: rgba(255, 255, 255, 0.3);
+  border: 3px solid #ffffff;
+  transform: translateX(-50%);
+}
+
+.goal-top {
+  top: -3%;
+  border-bottom: none;
+}
+
+.goal-bottom {
+  bottom: -3%;
+  border-top: none;
+}
+
+/* Penalty Spots */
+.penalty-spot {
+  position: absolute;
+  left: 50%;
+  width: 10px;
+  height: 10px;
+  background: #ffffff;
+  border-radius: 50%;
+  transform: translateX(-50%);
+}
+
+.penalty-spot-top {
+  top: 15%;
+}
+
+.penalty-spot-bottom {
+  bottom: 15%;
+}
+
+/* Corner Arcs */
+.corner-arc {
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  border: 3px solid #ffffff;
+  border-radius: 50%;
+}
+
+.corner-arc-top-left {
+  top: -15px;
+  left: -15px;
+  border-right: none;
+  border-bottom: none;
+}
+
+.corner-arc-top-right {
+  top: -15px;
+  right: -15px;
+  border-left: none;
+  border-bottom: none;
+}
+
+.corner-arc-bottom-left {
+  bottom: -15px;
+  left: -15px;
+  border-right: none;
+  border-top: none;
+}
+
+.corner-arc-bottom-right {
+  bottom: -15px;
+  right: -15px;
+  border-left: none;
+  border-top: none;
+}
+
+/* Player Positions */
+.player-position {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.player-position:hover {
+  transform: translate(-50%, -50%) scale(1.15);
+}
+
+.player-circle {
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(135deg, #3b82f6 0%, #1e40af 100%);
+  border: 3px solid #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: white;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+  margin: 0 auto 8px;
+}
+
+.player-position:hover .player-circle {
+  box-shadow: 0 6px 12px rgba(59, 130, 246, 0.5);
+}
+
+.player-role {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #ffffff;
+  background: rgba(0, 0, 0, 0.7);
+  padding: 4px 10px;
+  border-radius: 12px;
+  white-space: nowrap;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+/* Player Roles Section */
+.player-roles-section {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.section-title {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #1f2937;
+}
+
+.icon {
+  font-size: 1.5rem;
+}
+
+.player-roles-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.player-role-card {
+  background: #f9fafb;
+  padding: 20px;
+  border-radius: 8px;
+  border-left: 4px solid #3b82f6;
+  transition: all 0.3s ease;
+}
+
+.player-role-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.role-name {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #3b82f6;
+  margin: 0 0 10px 0;
+}
+
+.role-description {
+  font-size: 0.95rem;
+  color: #4b5563;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Formation Details */
+.formation-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.advantages-section,
+.disadvantages-section {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.advantages-title {
+  color: #10b981;
+}
+
+.disadvantages-title {
+  color: #ef4444;
+}
+
+.advantages-list,
+.disadvantages-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.advantage-item,
+.disadvantage-item {
+  display: flex;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.advantage-item:last-child,
+.disadvantage-item:last-child {
+  border-bottom: none;
+}
+
+.bullet {
+  font-size: 1.5rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.advantage-item .bullet {
+  color: #10b981;
+}
+
+.disadvantage-item .bullet {
+  color: #ef4444;
+}
+
+.text {
+  font-size: 0.95rem;
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+/* Formation Traits */
+.formation-traits-section {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.formation-traits-title {
+  color: #8b5cf6;
+}
+
+.traits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.trait-item {
+  background: #f9fafb;
+  padding: 12px 16px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #e5e7eb;
+}
+
+.trait-name {
+  font-weight: 600;
+  color: #374151;
+  font-size: 0.85rem;
+}
+
+.trait-value {
+  font-weight: 700;
+  color: #8b5cf6;
+  font-size: 0.2rem;
+}
+
+/* Best For Section */
+.best-for-section {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 0;
+}
+
+.best-for-title {
+  color: #f59e0b;
+}
+
+.best-for-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.best-for-tag {
+  background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.best-for-tag:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(245, 158, 11, 0.3);
+}
